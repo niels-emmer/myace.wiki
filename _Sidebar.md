@@ -1,0 +1,16 @@
+### MyACE Docs
+
+- [Home](Home)
+- [Architecture](Architecture)
+- [Data Model](Data-Model)
+- [Invariants](Invariants)
+- [Extending MyACE](Extending-MyACE)
+- [Debugging](Debugging)
+- [ADR Index](ADR-Index)
+  - [ADR-0001-canonical-ir-as-markdown-with-frontmatter](ADR-0001-canonical-ir-as-markdown-with-frontmatter)
+  - [ADR-0002-session-cookie-auth](ADR-0002-session-cookie-auth)
+  - [ADR-0003-ownership-based-authorization](ADR-0003-ownership-based-authorization)
+  - [ADR-0004-github-export-via-rest-api](ADR-0004-github-export-via-rest-api)
+  - [ADR-0005-email-password-baseline-auth](ADR-0005-email-password-baseline-auth)
+  - [ADR-0006-encrypted-admin-editable-secrets](ADR-0006-encrypted-admin-editable-secrets)
+- [Adapter Research](Adapter-Research)
