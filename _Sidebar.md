@@ -13,4 +13,6 @@
   - [ADR-0004-github-export-via-rest-api](ADR-0004-github-export-via-rest-api)
   - [ADR-0005-email-password-baseline-auth](ADR-0005-email-password-baseline-auth)
   - [ADR-0006-encrypted-admin-editable-secrets](ADR-0006-encrypted-admin-editable-secrets)
+  - [ADR-0007-additive-user-role-column](ADR-0007-additive-user-role-column)
+  - [ADR-0008-collection-moderation-state-machine](ADR-0008-collection-moderation-state-machine)
 - [Adapter Research](Adapter-Research)

@@ -31,3 +31,5 @@ ADR-00XX`.
 | [0004](ADR-0004-github-export-via-rest-api) | GitHub export via REST API, not a local git clone/push | Accepted |
 | [0005](ADR-0005-email-password-baseline-auth) | Email+password as the baseline auth method, SSO optional | Accepted |
 | [0006](ADR-0006-encrypted-admin-editable-secrets) | Encrypted admin-editable secrets in the database | Accepted |
+| [0007](ADR-0007-additive-user-role-column) | Additive `role` column alongside `is_admin` | Accepted |
+| [0008](ADR-0008-collection-moderation-state-machine) | Collection moderation state machine replaces self-serve publish | Accepted |
