@@ -16,4 +16,5 @@
   - [ADR-0007-additive-user-role-column](ADR-0007-additive-user-role-column)
   - [ADR-0008-collection-moderation-state-machine](ADR-0008-collection-moderation-state-machine)
   - [ADR-0009-manifest-based-drift-detection](ADR-0009-manifest-based-drift-detection)
+  - [ADR-0010-structured-handoff-field](ADR-0010-structured-handoff-field)
 - [Adapter Research](Adapter-Research)

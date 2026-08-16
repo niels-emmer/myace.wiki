@@ -34,3 +34,4 @@ ADR-00XX`.
 | [0007](ADR-0007-additive-user-role-column) | Additive `role` column alongside `is_admin` | Accepted |
 | [0008](ADR-0008-collection-moderation-state-machine) | Collection moderation state machine replaces self-serve publish | Accepted |
 | [0009](ADR-0009-manifest-based-drift-detection) | Local manifest file, not new server state, for drift detection | Accepted |
+| [0010](ADR-0010-structured-handoff-field) | `handoff_to` field on agent artifacts, not a new join table | Accepted |
