@@ -33,3 +33,4 @@ ADR-00XX`.
 | [0006](ADR-0006-encrypted-admin-editable-secrets) | Encrypted admin-editable secrets in the database | Accepted |
 | [0007](ADR-0007-additive-user-role-column) | Additive `role` column alongside `is_admin` | Accepted |
 | [0008](ADR-0008-collection-moderation-state-machine) | Collection moderation state machine replaces self-serve publish | Accepted |
+| [0009](ADR-0009-manifest-based-drift-detection) | Local manifest file, not new server state, for drift detection | Accepted |

@@ -15,4 +15,5 @@
   - [ADR-0006-encrypted-admin-editable-secrets](ADR-0006-encrypted-admin-editable-secrets)
   - [ADR-0007-additive-user-role-column](ADR-0007-additive-user-role-column)
   - [ADR-0008-collection-moderation-state-machine](ADR-0008-collection-moderation-state-machine)
+  - [ADR-0009-manifest-based-drift-detection](ADR-0009-manifest-based-drift-detection)
 - [Adapter Research](Adapter-Research)
