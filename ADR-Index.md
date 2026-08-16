@@ -35,3 +35,5 @@ ADR-00XX`.
 | [0008](ADR-0008-collection-moderation-state-machine) | Collection moderation state machine replaces self-serve publish | Accepted |
 | [0009](ADR-0009-manifest-based-drift-detection) | Local manifest file, not new server state, for drift detection | Accepted |
 | [0010](ADR-0010-structured-handoff-field) | `handoff_to` field on agent artifacts, not a new join table | Accepted |
+| [0011](ADR-0011-public-demo-sandbox) | A stateless, rate-limited public demo endpoint | Accepted |
+| [0012](ADR-0012-manual-collection-freshness-verification) | Manual freshness verification, not automated content checking | Accepted |

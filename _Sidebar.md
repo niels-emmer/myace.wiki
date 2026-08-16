@@ -17,4 +17,6 @@
   - [ADR-0008-collection-moderation-state-machine](ADR-0008-collection-moderation-state-machine)
   - [ADR-0009-manifest-based-drift-detection](ADR-0009-manifest-based-drift-detection)
   - [ADR-0010-structured-handoff-field](ADR-0010-structured-handoff-field)
+  - [ADR-0011-public-demo-sandbox](ADR-0011-public-demo-sandbox)
+  - [ADR-0012-manual-collection-freshness-verification](ADR-0012-manual-collection-freshness-verification)
 - [Adapter Research](Adapter-Research)
