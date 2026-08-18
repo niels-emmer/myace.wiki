@@ -37,3 +37,4 @@ ADR-00XX`.
 | [0010](ADR-0010-structured-handoff-field) | `handoff_to` field on agent artifacts, not a new join table | Accepted |
 | [0011](ADR-0011-public-demo-sandbox) | A stateless, rate-limited public demo endpoint | Accepted |
 | [0012](ADR-0012-manual-collection-freshness-verification) | Manual freshness verification, not automated content checking | Accepted |
+| [0013](ADR-0013-post-hoc-unpublish) | Post-hoc unpublish for approved collections | Accepted |

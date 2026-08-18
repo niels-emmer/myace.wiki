@@ -19,4 +19,5 @@
   - [ADR-0010-structured-handoff-field](ADR-0010-structured-handoff-field)
   - [ADR-0011-public-demo-sandbox](ADR-0011-public-demo-sandbox)
   - [ADR-0012-manual-collection-freshness-verification](ADR-0012-manual-collection-freshness-verification)
+  - [ADR-0013-post-hoc-unpublish](ADR-0013-post-hoc-unpublish)
 - [Adapter Research](Adapter-Research)
