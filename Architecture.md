@@ -37,7 +37,7 @@ flowchart LR
   API token, not a browser session. `myace check`/`myace watch` detect
   drift (local hand-edits, or a stale server-side compile) against a local
   manifest `pull` writes — see [ADR-0009](ADR-0009-manifest-based-drift-detection)
-  and [docs/cli.md](https://github.com/niels-emmer/myace/blob/main/docs/cli.md#sync-and-drift-detection-check-and-watch).
+  and [docs/cli.md](CLI#sync-and-drift-detection-check-and-watch).
 
 None of the three talk to Postgres directly except the backend — the
 frontend and CLI only ever see the HTTP API.
@@ -188,6 +188,6 @@ See [invariants.md](Invariants#authorization) for the exact rules and
 Three Compose files layer on top of each other — base (single-machine
 prod), `+dev` (direct backend port, host dir mounted for the scanner, CORS
 for Vite), and `+prod` (VPS behind a reverse proxy, no host ports). See
-[deployment.md](https://github.com/niels-emmer/myace/blob/main/docs/deployment.md) for the full table, the exact commands for
+[deployment.md](Deployment) for the full table, the exact commands for
 each shape, and the fork-hardening checklist to work through before
 exposing any of them beyond localhost.

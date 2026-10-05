@@ -60,7 +60,7 @@ partially addressed: `_is_bootstrap_admin` (`backend/app/api/auth.py`) now
 checks `settings.admin_bootstrap_enabled` (default `true`) before the
 `count == 0` check. Operators are expected to set it to `false` in `.env`
 immediately after creating their own admin account on a public deployment
-— see [deployment.md](https://github.com/niels-emmer/myace/blob/main/docs/deployment.md#fork-it-and-make-it-yours)'s "Fork
+— see [deployment.md](Deployment#fork-it-and-make-it-yours)'s "Fork
 it and make it yours" checklist. This narrows the
 exposure window but doesn't close it outright (still a check-then-act race
 during that window); invite-only registration or email verification would
