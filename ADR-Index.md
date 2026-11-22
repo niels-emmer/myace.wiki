@@ -38,4 +38,6 @@ ADR-00XX`.
 | [0011](ADR-0011-public-demo-sandbox) | A stateless, rate-limited public demo endpoint | Accepted |
 | [0012](ADR-0012-manual-collection-freshness-verification) | Manual freshness verification, not automated content checking | Accepted |
 | [0013](ADR-0013-post-hoc-unpublish) | Post-hoc unpublish for approved collections | Accepted |
-| [0014](ADR-0014-public-pack-browsing) | Public read-only pack browsing (storefront allowlist) | Proposed |
+| [0014](ADR-0014-public-pack-browsing) | Public read-only pack browsing (storefront allowlist) | Accepted |
+| [0015](ADR-0015-pack-reference-freeze) | Referenced packs freeze to a snapshot when unavailable | Accepted |
+| [0016](ADR-0016-companion-direct-apply) | Companion direct apply: preview-then-confirm local writes | Accepted |
