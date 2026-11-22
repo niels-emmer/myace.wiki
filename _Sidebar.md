@@ -24,5 +24,6 @@
   - [ADR-0011-public-demo-sandbox](ADR-0011-public-demo-sandbox)
   - [ADR-0012-manual-collection-freshness-verification](ADR-0012-manual-collection-freshness-verification)
   - [ADR-0013-post-hoc-unpublish](ADR-0013-post-hoc-unpublish)
+  - [ADR-0015-pack-reference-freeze](ADR-0015-pack-reference-freeze)
   - [ADR-0016-companion-direct-apply](ADR-0016-companion-direct-apply)
 - [Adapter Research](Adapter-Research)
