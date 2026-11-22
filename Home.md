@@ -41,6 +41,9 @@ depth, it links here.
   reverse proxy — including an nginx-proxy-manager walkthrough).
 - **[cli.md](CLI)** — installing `myace` (binary or pip), the full
   command reference, and the `import`/`serve`/`check`/`watch` workflows.
+- **[onboarding-wizard.md](Onboarding-Wizard)** — the five-step first-run
+  wizard, resume/skip semantics, add-on pairing, install methods, and why an
+  install claim is not verification.
 - **[ci-drift-check.md](CI-Drift-Check)** — the distributable
   `myace-check` GitHub Action other repos use to fail CI on sync drift
   against a MyACE server.
