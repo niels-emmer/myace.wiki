@@ -25,7 +25,7 @@ depth, it links here.
   + Bearer token), route groups, and working curl examples. The canonical
   machine-readable spec is served at `/openapi.json`; this file is the
   orientation layer on top of it.
-- **[architecture.md](Architecture)** — the three components, how they
+- **[architecture.md](Architecture)** — the components, how they
   talk to each other, the compilation pipeline, and the authentication
   model. Start here.
 - **[data-model.md](Data-Model)** — every table, its columns, and how
@@ -41,6 +41,8 @@ depth, it links here.
   reverse proxy — including an nginx-proxy-manager walkthrough).
 - **[cli.md](CLI)** — installing `myace` (binary or pip), the full
   command reference, and the `import`/`serve`/`check`/`watch` workflows.
+- **[mcp.md](https://github.com/niels-emmer/myace/blob/main/docs/mcp.md)** — the read-only MCP server: connecting an agent, the
+  five tools and four resources, limits, and troubleshooting.
 - **[onboarding-wizard.md](Onboarding-Wizard)** — the five-step first-run
   wizard, resume/skip semantics, add-on pairing, install methods, and why an
   install claim is not verification.

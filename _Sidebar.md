@@ -27,4 +27,5 @@
   - [ADR-0014-public-pack-browsing](ADR-0014-public-pack-browsing)
   - [ADR-0015-pack-reference-freeze](ADR-0015-pack-reference-freeze)
   - [ADR-0016-companion-direct-apply](ADR-0016-companion-direct-apply)
+  - [ADR-0018-public-read-only-mcp-server](ADR-0018-public-read-only-mcp-server)
 - [Adapter Research](Adapter-Research)
