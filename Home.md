@@ -41,7 +41,7 @@ depth, it links here.
   reverse proxy — including an nginx-proxy-manager walkthrough).
 - **[cli.md](CLI)** — installing `myace` (binary or pip), the full
   command reference, and the `import`/`serve`/`check`/`watch` workflows.
-- **[mcp.md](https://github.com/niels-emmer/myace/blob/main/docs/mcp.md)** — the read-only MCP server: connecting an agent, the
+- **[mcp.md](MCP-Server)** — the read-only MCP server: connecting an agent, the
   five tools and four resources, limits, and troubleshooting.
 - **[onboarding-wizard.md](Onboarding-Wizard)** — the five-step first-run
   wizard, resume/skip semantics, add-on pairing, install methods, and why an

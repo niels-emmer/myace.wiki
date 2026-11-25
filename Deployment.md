@@ -160,7 +160,7 @@ override layer is responsible for.
 
 ### MCP server (optional)
 
-The public MCP server ([docs/mcp.md](https://github.com/niels-emmer/myace/blob/main/docs/mcp.md)) is a fourth container, behind a
+The public MCP server ([docs/mcp.md](MCP-Server)) is a fourth container, behind a
 Compose *profile* rather than another compose file:
 
 ```bash

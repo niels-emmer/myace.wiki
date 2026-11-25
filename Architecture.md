@@ -47,7 +47,7 @@ flowchart LR
   backend's anonymous routes and adds nothing of its own — the only new
   primitive it needed was a pack-scoped compile
   (`compile_pack()`), see [ADR-0018](ADR-0018-public-read-only-mcp-server)
-  and [docs/mcp.md](https://github.com/niels-emmer/myace/blob/main/docs/mcp.md).
+  and [docs/mcp.md](MCP-Server).
 
 Only the backend talks to Postgres directly — the frontend, CLI and MCP
 server only ever see the HTTP API.
@@ -167,11 +167,13 @@ public list: `/health`, the auth entry points (`/auth/register`,
 `/auth/callback/{provider}`, `/auth/providers`), `POST /demo/compile` — the
 stateless public demo endpoint behind the `/welcome` landing page (see
 [ADR-0011](ADR-0011-public-demo-sandbox) and AGENTS.md rule 36 for why
-this one earns the exception) — and the five anonymous storefront reads
-under `/collections/community*` (see
-[ADR-0014](ADR-0014-public-pack-browsing) and AGENTS.md rules 13/42:
-approved-only, sanitized, read-only, and rate-limited). Everything else goes
-through one of two mechanisms feeding one dependency:
+this one earns the exception) — and the anonymous public reads under
+`/collections/community*`, together with `GET
+/collections/community/{id}/install.md` and `GET /frameworks` (see
+[ADR-0014](ADR-0014-public-pack-browsing),
+[ADR-0018](ADR-0018-public-read-only-mcp-server) and AGENTS.md rules
+13/42/43: approved-only, sanitized, read-only, and rate-limited). Everything
+else goes through one of two mechanisms feeding one dependency:
 
 - **Session cookie** — set after `/auth/login` (email+password) or an
   OIDC/GitHub/Google callback. This is what the web UI uses.
