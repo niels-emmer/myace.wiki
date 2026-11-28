@@ -42,3 +42,4 @@ ADR-00XX`.
 | [0015](ADR-0015-pack-reference-freeze) | Referenced packs freeze to a snapshot when unavailable | Accepted |
 | [0016](ADR-0016-companion-direct-apply) | Companion direct apply: preview-then-confirm local writes | Accepted |
 | [0018](ADR-0018-public-read-only-mcp-server) | A public, read-only MCP server for packs | Accepted |
+| [0019](ADR-0019-agent-level-permissions-no-shared-config) | Agent-level permissions, compiled into agent files only | Accepted |
